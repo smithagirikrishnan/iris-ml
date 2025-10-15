@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Iris ML Prediction</title>
+</head>
+<body>
+    <h1>Iris ML Prediction</h1>
+    <form method="post">
+        <input type="number" step="any" name="f1" placeholder="Feature 1" required>
+        <input type="number" step="any" name="f2" placeholder="Feature 2" required>
+        <input type="number" step="any" name="f3" placeholder="Feature 3" required>
+        <input type="number" step="any" name="f4" placeholder="Feature 4" required>
+        <button type="submit">Predict</button>
+    </form>
+    {% if prediction is not none %}
+    <h2>Prediction: {{ prediction }}</h2>
+    {% endif %}
+</body>
+</html>
